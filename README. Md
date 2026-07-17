@@ -1,1 +1,65 @@
-Add project documentation
+# AWS EC2 Apache Web Server - Advanced v2
+
+## Project Overview
+This project demonstrates deploying a custom Apache web server on an Amazon EC2 instance running Amazon Linux 2023.
+
+## Technologies Used
+- Amazon EC2
+- Amazon Linux 2023
+- Apache HTTP Server
+- Linux Bash
+- HTML5
+- CSS3
+- Security Groups
+- HTTP Port 80
+
+## Objectives
+- Launch an EC2 instance.
+- Install Apache HTTP Server.
+- Configure Apache to start automatically.
+- Create a custom HTML webpage.
+- Create a custom CSS stylesheet.
+- Link the HTML page to the stylesheet.
+- Verify the website locally and publicly.
+- Validate Apache service status.
+
+## Commands Used
+
+```bash
+sudo dnf install httpd -y
+sudo systemctl enable httpd
+sudo systemctl start httpd
+sudo systemctl status httpd
+cd /var/www/html
+sudo nano index.html
+sudo nano styles.css
+curl http://localhost
+```
+
+## Website Features
+- Custom title
+- Professional landing page
+- External CSS styling
+- AWS-themed colors
+- Responsive layout
+- Technology list
+- Server status display
+
+## Validation
+- Apache service running successfully.
+- Website accessible through the EC2 public IP.
+- HTML and CSS linked correctly.
+- HTTP Port 80 enabled in the Security Group.
+
+## Skills Demonstrated
+- AWS EC2
+- Linux Administration
+- Apache Web Server
+- HTML
+- CSS
+- Bash
+- Cloud Infrastructure
+- Web Deployment
+
+## Outcome
+Successfully deployed and customized an Apache web server on Amazon EC2 using Amazon Linux 2023 with external CSS styling and verified public web access.
