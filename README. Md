@@ -65,17 +65,7 @@ curl http://localhost
 Successfully deployed and customized an Apache web server on Amazon EC2 using Amazon Linux 2023 with external CSS styling and verified public web access.
 
 
+
 ## 📸 Project Screenshots
 
-### Finished Website
-![Finished Website](Images/IMG_20260717_011244.jpg)
-
-### EC2 Terminal
-![EC2 Terminal](Images/IMG_20260717_011251.jpg)
-
-### Security Group Inbound Rules
-![Security Group Inbound Rules](Images/IMG_20260717_011241.jpg)
-
-### AWS EC2 Console
-![AWS EC2 Console](Images/IMG_20260717_011224.jpg)
-
+Screenshots are available in the **Images** folder of this repository.
